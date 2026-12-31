@@ -1,0 +1,29 @@
+FOTOS Y VIDEOS DE AURALÍ
+========================
+
+1. FOTOS DE LOS MUÑEQUITOS (colócalas directamente aquí en img/)
+-----------------------------------------------------------------
+  osito-mochi.jpg       -> Osito Mochi (10€)
+  conejita-nube.jpg     -> Conejita Nube (10€)
+  gatita-mimi.jpg       -> Gatita Mimi (15€)
+  zorrito-canela.jpg    -> Zorrito Canela (15€)
+  dragoncito-verde.jpg  -> Dragoncito Verde (20€)
+  muneca-amelia.jpg     -> Muñeca Amelia (20€)
+  oso-polar-max.jpg     -> Oso Polar Max (30€)
+  sirena-luna.jpg       -> Sirena Luna (30€)
+
+  En cuanto pongas estas fotos aquí, aparecerán solas tanto en el
+  catálogo como en la página de detalle de cada muñequito.
+
+2. FOTOS DEL PROCESO, RESULTADOS Y VIDEOS
+------------------------------------------
+  - img/proceso/     -> Fotos de manos tejiendo, ovillos, muñecos a medio hacer
+  - img/resultados/  -> Fotos de muñecos terminados y entregados
+  - img/videos/      -> Videos cortos en .mp4 del proceso de tejido
+
+  Cuando las subas aquí, avísame y las conecto en la sección
+  "Del hilo al muñequito" en un segundo.
+
+CONSEJOS:
+- Formato recomendado fotos: JPG o PNG (cuadradas 1:1 para catálogo)
+- Formato recomendado videos: MP4 (vertical u horizontal, cortos 10-30s)
